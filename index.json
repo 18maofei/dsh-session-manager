@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH community plugins",
+    "zh": "DSH 社区插件"
+  },
+  "description": {
+    "en": "Community-maintained extensions for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 社区维护的扩展。"
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率工具"
+        }
+      }
+    },
+    "labels": {
+      "sessions": {
+        "title": {
+          "en": "Sessions",
+          "zh": "会话"
+        }
+      },
+      "files": {
+        "title": {
+          "en": "Files",
+          "zh": "文件"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-session-manager",
+      "title": {
+        "en": "DSH session manager",
+        "zh": "DSH 会话管理"
+      },
+      "description": {
+        "en": "Add a confirmed delete action to session menus and create per-session workspace folders on demand for file work.",
+        "zh": "为会话菜单添加二次确认的永久删除操作，并在需要保存文件时按需创建会话专属工作区子目录。"
+      },
+      "icon": "icon.svg",
+      "author": "18maofei",
+      "homepage": "https://github.com/18maofei/dsh-session-manager",
+      "repository": {
+        "url": "https://github.com/18maofei/dsh-session-manager"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": ["dsh", "session", "delete", "workspace", "files"],
+        "labels": ["sessions", "files"]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797436218,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/18maofei/dsh-session-manager",
+            "commit": "db4baa21d7122c10543f9aa430bb4f1ed6a34d4e"
+          },
+          "engines": {
+            "dsh": "=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
