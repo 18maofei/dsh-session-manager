@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH session manager",
+    "description": "Create workspace subfolders on demand for file work, and permanently delete stopped, unloaded sessions from their menu."
+  }
+}
